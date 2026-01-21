@@ -56311,3 +56311,162 @@
                                                              |   ├─ TID 33644 name=cu_rrc_2 cpu=110% mem=1.25MB
                                                              |   ├─ TID 33645 name=cu_rrc_3 cpu=110% mem=1.25MB
                                                              |----------------------------------------------
+===== START THREAD MONITOR 2026-01-21 23:47:40.935 =====
+2026-01-21 23:47:40.944 | SYS process not found              |
+2026-01-21 23:47:41.456 | SYS process not found              |
+2026-01-21 23:47:41.971 | SYS process not found              |
+2026-01-21 23:47:42.484 | SYS process not found              |
+2026-01-21 23:47:42.995 | SYS process not found              |
+2026-01-21 23:47:43.509 | SYS process not found              |
+2026-01-21 23:47:44.020 | SYS process not found              |
+2026-01-21 23:47:44.531 | SYS process not found              |
+2026-01-21 23:47:45.041 | SYS process not found              |
+2026-01-21 23:47:45.553 | SYS process not found              |
+2026-01-21 23:47:46.065 | SYS process not found              |
+2026-01-21 23:47:46.577 | SYS process not found              |
+2026-01-21 23:47:47.091 | SYS process not found              |
+2026-01-21 23:47:47.602 | SYS process not found              |
+2026-01-21 23:47:48.113 | SYS process not found              |
+2026-01-21 23:47:48.624 | SYS process not found              |
+2026-01-21 23:47:49.136 | SYS process not found              |
+2026-01-21 23:47:49.697 | SYS process not found              |
+2026-01-21 23:47:50.221 | SYS process not found              |
+2026-01-21 23:47:50.732 | SYS process not found              |
+2026-01-21 23:47:51.245 | SYS process not found              |
+2026-01-21 23:47:51.757 | SYS process not found              |
+2026-01-21 23:47:52.274 | SYS process not found              |
+2026-01-21 23:47:52.785 | SYS process not found              |
+2026-01-21 23:47:53.297 | SYS process not found              |
+2026-01-21 23:47:53.808 | SYS process not found              |
+2026-01-21 23:47:54.319 | SYS process not found              |
+2026-01-21 23:47:54.830 | SYS process not found              |
+2026-01-21 23:47:55.342 | SYS process not found              |
+2026-01-21 23:47:55.852 | SYS process not found              |
+2026-01-21 23:47:56.367 | SYS process not found              |
+2026-01-21 23:47:56.878 | SYS process not found              |
+2026-01-21 23:47:57.388 | SYS process not found              |
+2026-01-21 23:47:57.898 | SYS process not found              |
+2026-01-21 23:47:58.408 | SYS process not found              |
+2026-01-21 23:47:58.919 | SYS process not found              |
+2026-01-21 23:47:59.431 | SYS process not found              |
+2026-01-21 23:47:59.943 | SYS process not found              |
+2026-01-21 23:48:00.453 | SYS process not found              |
+2026-01-21 23:48:00.963 | SYS process not found              |
+2026-01-21 23:48:01.472 | SYS process not found              |
+2026-01-21 23:48:01.982 | SYS process not found              |
+2026-01-21 23:48:02.491 | SYS process not found              |
+2026-01-21 23:48:03.002 | SYS process not found              |
+2026-01-21 23:48:03.513 | SYS process not found              |
+2026-01-21 23:48:04.024 | SYS process not found              |
+2026-01-21 23:48:04.537 | SYS process not found              |
+2026-01-21 23:48:07.974 | SYS process not found              |
+2026-01-21 23:48:08.486 | SYS process not found              |
+2026-01-21 23:48:08.997 | SYS process not found              |
+2026-01-21 23:48:09.510 | SYS process not found              |
+2026-01-21 23:48:10.021 | SYS process not found              |
+2026-01-21 23:48:10.531 | SYS process not found              |
+2026-01-21 23:48:11.041 | SYS process not found              |
+2026-01-21 23:48:11.551 | SYS process not found              |
+2026-01-21 23:48:12.061 | SYS process not found              |
+2026-01-21 23:48:12.571 | SYS process not found              |
+2026-01-21 23:48:13.080 | SYS process not found              |
+2026-01-21 23:48:13.590 | SYS process not found              |
+2026-01-21 23:48:14.100 | SYS process not found              |
+2026-01-21 23:48:14.611 | SYS process not found              |
+2026-01-21 23:48:15.121 | SYS process not found              |
+2026-01-21 23:48:15.631 | SYS process not found              |
+2026-01-21 23:48:16.141 | SYS process not found              |
+2026-01-21 23:48:16.652 | SYS process not found              |
+2026-01-21 23:48:17.163 | SYS process not found              |
+2026-01-21 23:48:17.674 | SYS process not found              |
+2026-01-21 23:48:18.183 | SYS process not found              |
+2026-01-21 23:48:18.693 | SYS process not found              |
+2026-01-21 23:48:19.215 | SYS process not found              |
+2026-01-21 23:48:19.724 | SYS process not found              |
+2026-01-21 23:48:20.235 | SYS process not found              |
+2026-01-21 23:48:20.745 | SYS process not found              |
+2026-01-21 23:48:21.256 | SYS process not found              |
+2026-01-21 23:48:21.765 | SYS cpu=32.65% mem=759/15659MB     | PROCESS pid=1760 name=cu_rrc cpu=0.0% mem=1.12MB
+                                                             |   ├─ TID 1761 name=cu_rrc_0 cpu=0.0% mem=1.12MB
+                                                             |   ├─ TID 1762 name=cu_rrc_1 cpu=0.0% mem=1.12MB
+                                                             |   ├─ TID 1763 name=cu_rrc_2 cpu=0.0% mem=1.12MB
+                                                             |   ├─ TID 1764 name=cu_rrc_3 cpu=0.0% mem=1.12MB
+                                                             |----------------------------------------------
+2026-01-21 23:48:22.315 | SYS cpu=32.65% mem=760/15659MB     | PROCESS pid=1760 name=cu_rrc cpu=322% mem=1.12MB
+                                                             |   ├─ TID 1761 name=cu_rrc_0 cpu=81.0% mem=1.12MB
+                                                             |   ├─ TID 1762 name=cu_rrc_1 cpu=81.0% mem=1.12MB
+                                                             |   ├─ TID 1763 name=cu_rrc_2 cpu=81.0% mem=1.12MB
+                                                             |   ├─ TID 1764 name=cu_rrc_3 cpu=81.0% mem=1.12MB
+                                                             |----------------------------------------------
+2026-01-21 23:48:22.854 | SYS cpu=32.65% mem=757/15659MB     | PROCESS pid=1760 name=cu_rrc cpu=559% mem=1.12MB
+                                                             |   ├─ TID 1761 name=cu_rrc_0 cpu=140% mem=1.12MB
+                                                             |   ├─ TID 1762 name=cu_rrc_1 cpu=140% mem=1.12MB
+                                                             |   ├─ TID 1763 name=cu_rrc_2 cpu=140% mem=1.12MB
+                                                             |   ├─ TID 1764 name=cu_rrc_3 cpu=140% mem=1.12MB
+                                                             |----------------------------------------------
+2026-01-21 23:48:23.396 | SYS cpu=32.65% mem=757/15659MB     | PROCESS pid=1760 name=cu_rrc cpu=397% mem=1.12MB
+                                                             |   ├─ TID 1761 name=cu_rrc_0 cpu=99.5% mem=1.12MB
+                                                             |   ├─ TID 1762 name=cu_rrc_1 cpu=99.5% mem=1.12MB
+                                                             |   ├─ TID 1763 name=cu_rrc_2 cpu=99.5% mem=1.12MB
+                                                             |   ├─ TID 1764 name=cu_rrc_3 cpu=99.5% mem=1.12MB
+                                                             |----------------------------------------------
+2026-01-21 23:48:23.939 | SYS cpu=32.65% mem=758/15659MB     | PROCESS pid=1760 name=cu_rrc cpu=516% mem=1.12MB
+                                                             |   ├─ TID 1761 name=cu_rrc_0 cpu=86.0% mem=1.12MB
+                                                             |   ├─ TID 1762 name=cu_rrc_1 cpu=86.0% mem=1.12MB
+                                                             |   ├─ TID 1763 name=cu_rrc_2 cpu=86.0% mem=1.12MB
+                                                             |   ├─ TID 1764 name=cu_rrc_3 cpu=86.0% mem=1.12MB
+                                                             |----------------------------------------------
+2026-01-21 23:48:24.479 | SYS cpu=32.65% mem=759/15659MB     | PROCESS pid=1760 name=cu_rrc cpu=422% mem=1.12MB
+                                                             |   ├─ TID 1761 name=cu_rrc_0 cpu=105% mem=1.12MB
+                                                             |   ├─ TID 1762 name=cu_rrc_1 cpu=105% mem=1.12MB
+                                                             |   ├─ TID 1763 name=cu_rrc_2 cpu=105% mem=1.12MB
+                                                             |   ├─ TID 1764 name=cu_rrc_3 cpu=105% mem=1.12MB
+                                                             |----------------------------------------------
+2026-01-21 23:48:25.021 | SYS cpu=32.65% mem=757/15659MB     | PROCESS pid=1760 name=cu_rrc cpu=375% mem=1.12MB
+                                                             |   ├─ TID 1761 name=cu_rrc_0 cpu=94.0% mem=1.12MB
+                                                             |   ├─ TID 1762 name=cu_rrc_1 cpu=94.0% mem=1.12MB
+                                                             |   ├─ TID 1763 name=cu_rrc_2 cpu=94.0% mem=1.12MB
+                                                             |   ├─ TID 1764 name=cu_rrc_3 cpu=94.0% mem=1.12MB
+                                                             |----------------------------------------------
+2026-01-21 23:48:25.563 | SYS cpu=32.65% mem=759/15659MB     | PROCESS pid=1760 name=cu_rrc cpu=435% mem=1.12MB
+                                                             |   ├─ TID 1761 name=cu_rrc_0 cpu=109% mem=1.12MB
+                                                             |   ├─ TID 1762 name=cu_rrc_1 cpu=109% mem=1.12MB
+                                                             |   ├─ TID 1763 name=cu_rrc_2 cpu=109% mem=1.12MB
+                                                             |   ├─ TID 1764 name=cu_rrc_3 cpu=109% mem=1.12MB
+                                                             |----------------------------------------------
+2026-01-21 23:48:26.111 | SYS cpu=32.65% mem=761/15659MB     | PROCESS pid=1760 name=cu_rrc cpu=396% mem=1.12MB
+                                                             |   ├─ TID 1761 name=cu_rrc_0 cpu=99.2% mem=1.12MB
+                                                             |   ├─ TID 1762 name=cu_rrc_1 cpu=99.2% mem=1.12MB
+                                                             |   ├─ TID 1763 name=cu_rrc_2 cpu=99.0% mem=1.12MB
+                                                             |   ├─ TID 1764 name=cu_rrc_3 cpu=99.0% mem=1.12MB
+                                                             |----------------------------------------------
+2026-01-21 23:48:26.654 | SYS cpu=32.65% mem=757/15659MB     | PROCESS pid=1760 name=cu_rrc cpu=443% mem=1.12MB
+                                                             |   ├─ TID 1761 name=cu_rrc_0 cpu=110% mem=1.12MB
+                                                             |   ├─ TID 1762 name=cu_rrc_1 cpu=110% mem=1.12MB
+                                                             |   ├─ TID 1763 name=cu_rrc_2 cpu=110% mem=1.12MB
+                                                             |   ├─ TID 1764 name=cu_rrc_3 cpu=110% mem=1.12MB
+                                                             |----------------------------------------------
+2026-01-21 23:48:27.195 | SYS cpu=32.65% mem=759/15659MB     | PROCESS pid=1760 name=cu_rrc cpu=408% mem=1.12MB
+                                                             |   ├─ TID 1761 name=cu_rrc_0 cpu=102% mem=1.12MB
+                                                             |   ├─ TID 1762 name=cu_rrc_1 cpu=102% mem=1.12MB
+                                                             |   ├─ TID 1763 name=cu_rrc_2 cpu=102% mem=1.12MB
+                                                             |   ├─ TID 1764 name=cu_rrc_3 cpu=102% mem=1.12MB
+                                                             |----------------------------------------------
+2026-01-21 23:48:27.739 | SYS cpu=32.65% mem=761/15659MB     | PROCESS pid=1760 name=cu_rrc cpu=448% mem=1.12MB
+                                                             |   ├─ TID 1761 name=cu_rrc_0 cpu=112% mem=1.12MB
+                                                             |   ├─ TID 1762 name=cu_rrc_1 cpu=112% mem=1.12MB
+                                                             |   ├─ TID 1763 name=cu_rrc_2 cpu=112% mem=1.12MB
+                                                             |   ├─ TID 1764 name=cu_rrc_3 cpu=112% mem=1.12MB
+                                                             |----------------------------------------------
+2026-01-21 23:48:28.281 | SYS cpu=32.65% mem=763/15659MB     | PROCESS pid=1760 name=cu_rrc cpu=418% mem=1.12MB
+                                                             |   ├─ TID 1761 name=cu_rrc_0 cpu=104% mem=1.12MB
+                                                             |   ├─ TID 1762 name=cu_rrc_1 cpu=104% mem=1.12MB
+                                                             |   ├─ TID 1763 name=cu_rrc_2 cpu=104% mem=1.12MB
+                                                             |   ├─ TID 1764 name=cu_rrc_3 cpu=104% mem=1.12MB
+                                                             |----------------------------------------------
+2026-01-21 23:48:28.823 | SYS cpu=32.65% mem=761/15659MB     | PROCESS pid=1760 name=cu_rrc cpu=451% mem=1.12MB
+                                                             |   ├─ TID 1761 name=cu_rrc_0 cpu=113% mem=1.12MB
+                                                             |   ├─ TID 1762 name=cu_rrc_1 cpu=113% mem=1.12MB
+                                                             |   ├─ TID 1763 name=cu_rrc_2 cpu=113% mem=1.12MB
+                                                             |   ├─ TID 1764 name=cu_rrc_3 cpu=113% mem=1.12MB
+                                                             |----------------------------------------------

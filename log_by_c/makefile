@@ -12,7 +12,7 @@ $(TARGET): $(SRC)
 	$(CC) $(CFLAGS) $^ -o $@ $(LDFLAGS)
 
 run: $(TARGET)
-	./$(TARGET) 0.5
+	./$(TARGET) 0
 
 debug:
 	$(CC) -g -O0 -Wall -Wextra -std=gnu11 $(SRC) -o $(TARGET)_dbg
