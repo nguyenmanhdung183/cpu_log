@@ -1,0 +1,1202 @@
+===== NEW LOG START interval=0s 2026-01-21 22:47:42.080 =====
+2026-01-21 22:47:42.089 | Found 15 log files (max: 10), deleting 5 oldest files...
+2026-01-21 22:47:42.130 | Deleting old log: cpu_log_rrc_2026.01.21_from_22h45m32s_to_22h45m40s.log.gz
+2026-01-21 22:47:42.140 | Deleting old log: cpu_log_rrc_2026.01.21_from_22h45m40s_to_22h45m48s.log.gz
+2026-01-21 22:47:42.150 | Deleting old log: cpu_log_rrc_2026.01.21_from_22h45m48s_to_22h46m00s.log.gz
+2026-01-21 22:47:42.160 | Deleting old log: cpu_log_rrc_2026.01.21_from_22h46m00s_to_22h46m08s.log.gz
+2026-01-21 22:47:42.170 | Deleting old log: cpu_log_rrc_2026.01.21_from_22h46m08s_to_22h46m16s.log.gz
+2026-01-21 22:47:42.181 | Cleanup complete: deleted 5 files, remaining: 10 files
+2026-01-21 22:47:42.187 | SYS cpu=34.20% mem=811/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:42.228 | SYS cpu=34.20% mem=813/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:42.268 | SYS cpu=34.20% mem=811/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:42.311 | SYS cpu=34.20% mem=809/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:42.351 | SYS cpu=34.20% mem=810/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:42.389 | SYS cpu=34.20% mem=811/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:42.427 | SYS cpu=34.20% mem=812/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:42.465 | SYS cpu=34.20% mem=813/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:46.094 | SYS cpu=34.20% mem=812/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:46.134 | SYS cpu=34.20% mem=813/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:46.178 | SYS cpu=34.20% mem=808/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:46.218 | SYS cpu=34.20% mem=810/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:46.259 | SYS cpu=34.20% mem=811/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:46.298 | SYS cpu=34.20% mem=812/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:46.335 | SYS cpu=34.20% mem=811/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:46.375 | SYS cpu=34.20% mem=813/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:46.414 | SYS cpu=34.20% mem=812/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:46.452 | SYS cpu=34.20% mem=813/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:46.489 | SYS cpu=34.20% mem=814/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:46.529 | SYS cpu=34.20% mem=816/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:46.566 | SYS cpu=34.20% mem=817/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:46.606 | SYS cpu=34.20% mem=818/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:46.648 | SYS cpu=34.20% mem=810/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:46.689 | SYS cpu=34.20% mem=812/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:46.727 | SYS cpu=34.20% mem=811/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:46.763 | SYS cpu=34.20% mem=813/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:46.799 | SYS cpu=34.20% mem=814/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:46.837 | SYS cpu=34.20% mem=815/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:46.875 | SYS cpu=34.20% mem=816/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:46.913 | SYS cpu=34.20% mem=812/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:46.952 | SYS cpu=34.20% mem=813/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:46.989 | SYS cpu=34.20% mem=812/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:47.028 | SYS cpu=34.20% mem=814/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:47.069 | SYS cpu=34.20% mem=816/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:47.108 | SYS cpu=34.20% mem=814/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:47.148 | SYS cpu=34.20% mem=813/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:47.185 | SYS cpu=34.20% mem=819/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:47.223 | SYS cpu=34.20% mem=814/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:47.262 | SYS cpu=34.20% mem=815/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:47.299 | SYS cpu=34.20% mem=816/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:47.339 | SYS cpu=34.20% mem=814/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:47.378 | SYS cpu=34.20% mem=812/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:47.418 | SYS cpu=34.20% mem=812/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:47.458 | SYS cpu=34.20% mem=813/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:47.496 | SYS cpu=34.20% mem=811/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:47.536 | SYS cpu=34.20% mem=813/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:47.576 | SYS cpu=34.20% mem=814/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:47.614 | SYS cpu=34.20% mem=815/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:47.652 | SYS cpu=34.20% mem=813/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:47.692 | SYS cpu=34.20% mem=815/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:47.730 | SYS cpu=34.20% mem=813/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:47.773 | SYS cpu=34.20% mem=811/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:47.814 | SYS cpu=34.20% mem=813/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:47.850 | SYS cpu=34.20% mem=814/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:47.887 | SYS cpu=34.20% mem=816/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:47.922 | SYS cpu=34.20% mem=817/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:47.963 | SYS cpu=34.20% mem=819/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:48.000 | SYS cpu=34.20% mem=820/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:48.038 | SYS cpu=34.20% mem=815/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:48.076 | SYS cpu=34.20% mem=813/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:48.117 | SYS cpu=34.20% mem=811/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:48.153 | SYS cpu=34.20% mem=814/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:48.191 | SYS cpu=34.20% mem=815/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:48.235 | SYS cpu=34.20% mem=817/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:48.276 | SYS cpu=34.20% mem=814/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:48.313 | SYS cpu=34.20% mem=815/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:48.351 | SYS cpu=34.20% mem=814/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:48.391 | SYS cpu=34.20% mem=809/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:48.430 | SYS cpu=34.20% mem=811/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:48.468 | SYS cpu=34.20% mem=812/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:48.507 | SYS cpu=34.20% mem=813/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:48.544 | SYS cpu=34.20% mem=814/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:48.582 | SYS cpu=34.20% mem=815/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:48.619 | SYS cpu=34.20% mem=817/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:48.657 | SYS cpu=34.20% mem=817/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:48.694 | SYS cpu=34.20% mem=813/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:48.732 | SYS cpu=34.20% mem=815/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:48.772 | SYS cpu=34.20% mem=814/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:48.814 | SYS cpu=34.20% mem=813/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:48.854 | SYS cpu=34.20% mem=811/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:48.903 | SYS cpu=34.20% mem=812/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:48.977 | SYS cpu=34.20% mem=813/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:49.030 | SYS cpu=34.20% mem=814/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:49.070 | SYS cpu=34.20% mem=812/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:49.107 | SYS cpu=34.20% mem=811/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:49.144 | SYS cpu=34.20% mem=812/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:49.188 | SYS cpu=34.20% mem=807/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:49.234 | SYS cpu=34.20% mem=809/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:49.278 | SYS cpu=34.20% mem=810/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:49.319 | SYS cpu=34.20% mem=812/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:49.359 | SYS cpu=34.20% mem=806/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:49.398 | SYS cpu=34.20% mem=807/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:49.436 | SYS cpu=34.20% mem=807/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:49.476 | SYS cpu=34.20% mem=810/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:49.513 | SYS cpu=34.20% mem=811/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:49.552 | SYS cpu=34.20% mem=812/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:49.593 | SYS cpu=34.20% mem=809/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:49.631 | SYS cpu=34.20% mem=810/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:49.671 | SYS cpu=34.20% mem=805/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:49.711 | SYS cpu=34.20% mem=807/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:49.750 | SYS cpu=34.20% mem=808/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:49.793 | SYS cpu=34.20% mem=810/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:49.832 | SYS cpu=34.20% mem=811/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:49.870 | SYS cpu=34.20% mem=813/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:49.910 | SYS cpu=34.20% mem=812/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:49.946 | SYS cpu=34.20% mem=810/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:49.983 | SYS cpu=34.20% mem=808/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:50.021 | SYS cpu=34.20% mem=806/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:50.060 | SYS cpu=34.20% mem=808/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:50.098 | SYS cpu=34.20% mem=810/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:50.136 | SYS cpu=34.20% mem=808/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:50.174 | SYS cpu=34.20% mem=810/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:50.215 | SYS cpu=34.20% mem=811/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:50.256 | SYS cpu=34.20% mem=812/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:50.295 | SYS cpu=34.20% mem=814/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:50.334 | SYS cpu=34.20% mem=805/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:50.372 | SYS cpu=34.20% mem=804/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:50.410 | SYS cpu=34.20% mem=806/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:50.445 | SYS cpu=34.20% mem=807/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:50.482 | SYS cpu=34.20% mem=806/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:50.521 | SYS cpu=34.20% mem=805/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:50.557 | SYS cpu=34.20% mem=807/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:50.594 | SYS cpu=34.20% mem=808/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:50.632 | SYS cpu=34.20% mem=809/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:50.673 | SYS cpu=34.20% mem=808/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:50.719 | SYS cpu=34.20% mem=806/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:50.758 | SYS cpu=34.20% mem=808/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:50.796 | SYS cpu=34.20% mem=809/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:50.831 | SYS cpu=34.20% mem=811/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:50.870 | SYS cpu=34.20% mem=808/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:50.908 | SYS cpu=34.20% mem=806/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:50.956 | SYS cpu=34.20% mem=804/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:50.994 | SYS cpu=34.20% mem=806/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:51.030 | SYS cpu=34.20% mem=808/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:51.067 | SYS cpu=34.20% mem=806/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:51.107 | SYS cpu=34.20% mem=808/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:51.145 | SYS cpu=34.20% mem=809/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:51.185 | SYS cpu=34.20% mem=811/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:51.223 | SYS cpu=34.20% mem=812/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:51.262 | SYS cpu=34.20% mem=810/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:51.303 | SYS cpu=34.20% mem=808/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:51.344 | SYS cpu=34.20% mem=807/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:51.383 | SYS cpu=34.20% mem=806/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:51.425 | SYS cpu=34.20% mem=807/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:51.464 | SYS cpu=34.20% mem=805/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:51.505 | SYS cpu=34.20% mem=804/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:51.547 | SYS cpu=34.20% mem=806/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:51.585 | SYS cpu=34.20% mem=807/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:51.625 | SYS cpu=34.20% mem=809/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:51.665 | SYS cpu=34.20% mem=811/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:51.701 | SYS cpu=34.20% mem=809/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:51.740 | SYS cpu=34.20% mem=806/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:51.779 | SYS cpu=34.20% mem=805/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:51.816 | SYS cpu=34.21% mem=806/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:51.856 | SYS cpu=34.21% mem=808/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:51.893 | SYS cpu=34.21% mem=809/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:51.934 | SYS cpu=34.21% mem=808/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:51.973 | SYS cpu=34.21% mem=809/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:52.012 | SYS cpu=34.21% mem=808/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:52.049 | SYS cpu=34.21% mem=809/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:52.088 | SYS cpu=34.21% mem=810/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:52.127 | SYS cpu=34.21% mem=809/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:52.164 | SYS cpu=34.21% mem=810/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:52.204 | SYS cpu=34.21% mem=810/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:52.245 | SYS cpu=34.21% mem=812/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:52.284 | SYS cpu=34.21% mem=811/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:52.321 | SYS cpu=34.21% mem=810/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:52.359 | SYS cpu=34.21% mem=808/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:52.398 | SYS cpu=34.21% mem=810/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:52.435 | SYS cpu=34.21% mem=808/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:52.472 | SYS cpu=34.21% mem=810/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:52.514 | SYS cpu=34.21% mem=812/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:52.555 | SYS cpu=34.21% mem=813/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:52.592 | SYS cpu=34.21% mem=806/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:52.629 | SYS cpu=34.21% mem=807/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:52.665 | SYS cpu=34.21% mem=808/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:52.705 | SYS cpu=34.21% mem=809/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:52.741 | SYS cpu=34.21% mem=807/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:52.779 | SYS cpu=34.21% mem=809/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:52.817 | SYS cpu=34.21% mem=810/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:52.854 | SYS cpu=34.21% mem=808/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:52.894 | SYS cpu=34.21% mem=810/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:52.932 | SYS cpu=34.21% mem=806/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:52.968 | SYS cpu=34.21% mem=807/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:53.005 | SYS cpu=34.21% mem=808/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:53.049 | SYS cpu=34.21% mem=810/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:53.088 | SYS cpu=34.21% mem=811/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:53.127 | SYS cpu=34.21% mem=809/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:53.165 | SYS cpu=34.21% mem=805/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:53.206 | SYS cpu=34.21% mem=807/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:53.242 | SYS cpu=34.21% mem=808/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:53.282 | SYS cpu=34.21% mem=807/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:53.334 | SYS cpu=34.21% mem=809/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:53.386 | SYS cpu=34.21% mem=806/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:53.431 | SYS cpu=34.21% mem=807/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:53.471 | SYS cpu=34.21% mem=809/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:53.510 | SYS cpu=34.21% mem=810/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:53.548 | SYS cpu=34.21% mem=808/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
+2026-01-21 22:47:53.585 | SYS cpu=34.21% mem=810/15659MB     | PROCESS pid=33641 name=cu_rrc cpu=439% mem=1.25MB
+                                                             |   ├─ TID 33642 name=cu_rrc_0 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33643 name=cu_rrc_1 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33644 name=cu_rrc_2 cpu=109% mem=1.25MB
+                                                             |   ├─ TID 33645 name=cu_rrc_3 cpu=109% mem=1.25MB
+                                                             |----------------------------------------------
